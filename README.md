@@ -10,7 +10,7 @@ Videojuego sencillo para móvil: eres una gaviota en el paseo de La Concha, en D
 
 - Arrastra el dedo para volar. En el ordenador, flechas o WASD, y espacio para soltar la caca.
 - Pasa por encima de un plato para robarlo y llévalo al nido, en la farola.
-- Pulpo, mejillones, gambas, gildas, boquerones, anchoas, aros de mar y pintxo donostiarra valen lo mismo: 10 puntos.
+- Pulpo, mejillones, langostinos, gildas, boquerones, anchoas, aros de mar y pintxo donostiarra valen lo mismo: 10 puntos.
 - Puedes llevar 6 platos. Cuantos más entregues de golpe, más puntos, pero vuelas más lenta.
 - Los camareros golpean donde vas a estar: cuando levanten la escoba, cambia de rumbo. Si te dan, pierdes lo que lleves encima.
 - Salen refuerzos a los 12 y a los 38 segundos.
